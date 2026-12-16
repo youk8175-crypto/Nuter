@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دليل الطبيعة – ألمانيا وفرنسا وسويسرا والنمسا</title>
+<meta name="claude:search" content="دليل سياحي عربي لأماكن الطبيعة والشواطئ وشواطئ FKK (العراة القانونية) في ألمانيا بشكل خاص، وفرنسا وسويسرا والنمسا. فيه تبويبات وفلتر حسب الدولة وبحث، وكل مكان له رابط خريطة.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f7f2;--card:#fff;--text:#1c2a22;--muted:#5d6e63;--accent:#2e7d4f;--accent2:#e3f1e8;--line:#dbe4dc;--de:#c9a227;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a14;--card:#18261d;--text:#e8f1ea;--muted:#9bb0a1;--accent:#5fc088;--accent2:#1f3528;--line:#294033;--de:#e0b93a}}
+:root[data-theme="dark"]{--bg:#101a14;--card:#18261d;--text:#e8f1ea;--muted:#9bb0a1;--accent:#5fc088;--accent2:#1f3528;--line:#294033;--de:#e0b93a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+header{padding:28px 16px 12px;text-align:center}
+h1{margin:0 0 6px;font-size:1.6rem}
+header p{margin:0;color:var(--muted);font-size:.95rem}
+.wrap{max-width:900px;margin:0 auto;padding:0 14px 40px}
+.tabs{display:flex;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0;z-index:5}
+.tab{flex:1;padding:10px 6px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;font:inherit;font-size:.92rem;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tools{display:flex;flex-direction:column;gap:10px;margin:6px 0 14px}
+input[type=search]{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.85rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent2);border-color:var(--accent);color:var(--accent);font-weight:600}
+.note{background:var(--accent2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.88rem;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.05rem}
+.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.badge{background:var(--accent2);color:var(--accent);padding:1px 8px;border-radius:999px}
+.badge.de{background:var(--de);color:#1c1c1c;font-weight:700}
+.card p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card a{align-self:flex-start;color:var(--accent);font-size:.88rem;text-decoration:none;font-weight:600}
+.empty{text-align:center;color:var(--muted);padding:30px}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:10px 16px 24px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌲 دليل الطبيعة والشواطئ</h1>
+<p>ألمانيا (التركيز الأساسي) • فرنسا • سويسرا • النمسا</p>
+</header>
+<div class="wrap">
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" data-s="nature" aria-selected="true">🏞️ الطبيعة</button>
+<button class="tab" role="tab" data-s="beach" aria-selected="false">🏖️ الشواطئ</button>
+<button class="tab" role="tab" data-s="fkk" aria-selected="false">☀️ شواطئ FKK</button>
+</div>
+<div class="tools">
+<input type="search" id="q" placeholder="ابحث باسم المكان أو المنطقة…">
+<div class="chips" id="chips"></div>
+</div>
+<div id="note"></div>
+<div class="grid" id="grid"></div>
+</div>
+<footer>المعلومات للتعريف العام. تأكد من الأوقات والقوانين المحلية قبل الزيارة.</footer>
+<script>
+var C={de:"ألمانيا",fr:"فرنسا",ch:"سويسرا",at:"النمسا"};
+// [قسم, دولة, الاسم, الاسم للخريطة, المنطقة, الوصف]
+var D=[
+["nature","de","سويسرا الساكسونية","Sächsische Schweiz","ساكسونيا","صخور رملية ضخمة وجسر باستيه الشهير ومسارات مشي رائعة قرب دريسدن."],
+["nature","de","الغابة السوداء","Schwarzwald","بادن-فورتمبرغ","غابات كثيفة وشلالات تريبرغ وبحيرات ومسارات مشي وقرى تقليدية."],
+["nature","de","بحيرة كونيغسزي","Königssee Berchtesgaden","بافاريا","بحيرة صافية بين جبال الألب، وتتجول فيها قوارب كهربائية فقط."],
+["nature","de","زوغشبيتزه","Zugspitze","بافاريا","أعلى قمة في ألمانيا، يوصل لها تلفريك وقطار جبلي."],
+["nature","de","وادي الراين الأوسط","Oberes Mittelrheintal","راينلاند-بفالز","قلاع على التلال ومزارع عنب ورحلات نهرية، من مواقع اليونسكو."],
+["nature","de","وادي الموزل","Moseltal","راينلاند-بفالز","قرى على ضفة النهر ومدرجات عنب ومسارات دراجات."],
+["nature","de","جبال الهارتس وبروكن","Harz Brocken","ساكسونيا السفلى","غابات وقطار بخاري يوصل لقمة بروكن."],
+["nature","de","منتزه مريتس الوطني","Müritz Nationalpark","مكلنبورغ","بحيرات وغابات وطيور برية، مناسب للتخييم والكاياك."],
+["nature","de","كريدفلزن في روغن","Königsstuhl Kreidefelsen Rügen","روغن","جروف طباشير بيضاء فوق بحر البلطيق وسط غابة الزان."],
+["nature","de","بحيرة بودنزي","Bodensee","بادن-فورتمبرغ","بحيرة كبيرة تطل على ألمانيا وسويسرا والنمسا، وجزيرة ماينau بحدائقها."],
+["nature","de","بحر الوادن","Wattenmeer Nationalpark","شمال ألمانيا","مد وجزر وسهول طينية، ويمكن المشي عليها مع مرشد."],
+["nature","de","الأيفل","Nationalpark Eifel","شمال الراين-وستفاليا","بحيرات بركانية وغابات ومسارات مشي هادئة."],
+["nature","fr","مضيق فردون","Gorges du Verdon","بروفانس","وادٍ بمياه فيروزية، مناسب للكاياك والمشي."],
+["nature","fr","مون بلان وشامونيه","Chamonix Mont Blanc","الألب","أعلى قمة في الألب وأنهار جليدية وتلفريك."],
+["nature","fr","كالانك مرسيليا","Calanques National Park Marseille","بروفانس","خلجان بين صخور كلسية ومياه صافية."],
+["nature","fr","إتريتا","Étretat falaises","نورماندي","أقواس وجروف طباشيرية على الأطلسي."],
+["nature","ch","ماترهورن","Matterhorn Zermatt","فاليه","أشهر جبل في سويسرا، ومنطقة زيرمات بدون سيارات."],
+["nature","ch","لاوتربرونن","Lauterbrunnen","برن","وادي فيه عشرات الشلالات وجروف عمودية."],
+["nature","ch","جليد ألتش","Aletsch Glacier","فاليه","أكبر نهر جليدي في الألب، من مواقع اليونسكو."],
+["nature","ch","بحيرة لوتسرن","Lake Lucerne","وسط سويسرا","بحيرة بين الجبال ورحلات بواخر وقمم مثل ريغي."],
+["nature","at","هالشتات","Hallstatt","سالزكامرغوت","قرية على بحيرة بين الجبال، من أجمل مناطق النمسا."],
+["nature","at","غروسغلوكنر","Grossglockner High Alpine Road","كارينثيا","طريق جبلي بانورامي بجانب أعلى قمة في النمسا."],
+["nature","at","شلالات كريمل","Krimml Waterfalls","سالزبورغ","أعلى شلالات في النمسا بثلاث مراحل."],
+["nature","at","فولفغانغزي","Wolfgangsee","سالزكامرغوت","بحيرة هادئة وقرى صغيرة وجبال شافبرغ."],
+["beach","de","زيلت","Sylt Strand Westerland","بحر الشمال","جزيرة بشواطئ طويلة وكثبان وهواء بحري، وسلال شاطئ شهيرة."],
+["beach","de","بينتس – روغن","Binz Strand Rügen","بحر البلطيق","شاطئ رملي واسع ومنتجعات بعمارة تاريخية."],
+["beach","de","فارنموند","Warnemünde Strand","روستوك","شاطئ عريض وميناء ومنارة ومطاعم سمك."],
+["beach","de","تيمندورفر شتراند","Timmendorfer Strand","شلزفيغ-هولشتاين","شاطئ عائلي وسهل الوصول من هامبورغ."],
+["beach","de","هيرينغسدورف – أوزيدوم","Heringsdorf Strand Usedom","أوزيدوم","أطول رصيف بحري في أوروبا وشاطئ رملي ناعم."],
+["beach","de","نوردرناي","Norderney Strand","فريزيا الشرقية","جزيرة بلا سيارات تقريبًا وشواطئ وكثبان."],
+["beach","fr","كوت دازور – نيس","Plage de Nice Promenade des Anglais","الريفييرا","شاطئ حصى وممشى طويل ومياه زرقاء."],
+["beach","fr","بياريتز","Grande Plage Biarritz","الباسك","شاطئ أطلسي مشهور بالأمواج وركوب الأمواج."],
+["beach","fr","كثيب بيلا","Dune du Pilat","أركاشون","أعلى كثيب رملي في أوروبا، والإطلالة على المحيط."],
+["beach","ch","ليدو لوتسرن","Strandbad Lido Luzern","لوتسرن","شاطئ بحيرة بمرافق وسباحة صيفية."],
+["beach","ch","شاطئ بحيرة جنيف","Plage Genève Bains des Pâquis","جنيف","منطقة سباحة على البحيرة بمقاهي وإطلالة على نافورة جيت دو."],
+["beach","at","فورتزي – كلاغنفورت","Strandbad Klagenfurt Wörthersee","كارينثيا","بحيرة دافئة صيفًا وشاطئ كبير بمرافق."],
+["beach","at","بودرسدورف – نويزيدلر","Podersdorf am See Strand","بورغنلاند","بحيرة ضحلة ممتازة للعائلات وركوب الأمواج الشراعية."],
+["fkk","de","بوهنه 16 – زيلت","Sylt FKK Strand Westerland","بحر الشمال","من أشهر مناطق FKK على بحر الشمال، وفيها أقسام منفصلة."],
+["fkk","de","بيرو نوردستراند","Prerow Nordstrand FKK","دارس","واحد من أقدم شواطئ FKK على البلطيق، وشاطئ رملي طبيعي."],
+["fkk","de","أوكرمونده / أوزيدوم","FKK Strand Usedom Ückeritz","أوزيدوم","شواطئ FKK ضمن غابة الصنوبر وبحر البلطيق."],
+["fkk","de","هيدنسي – فيتا","Hiddensee FKK Strand","البلطيق","جزيرة هادئة بدون سيارات وفيها مناطق FKK."],
+["fkk","de","موغلزي – برلين","Müggelsee FKK Berlin","برلين","مناطق FKK على بحيرة داخل برلين."],
+["fkk","de","الحديقة الإنجليزية – ميونخ","Englischer Garten Schönfeldwiese","ميونخ","مرج مخصص لـFKK داخل الحديقة، وهو معروف في المدينة."],
+["fkk","fr","كاب داغد","Cap d'Agde Village Naturiste","لانغدوك","أكبر قرية طبيعية للـFKK في أوروبا، وفيها شاطئ ومرافق."],
+["fkk","fr","مونتاليفيه","Montalivet Naturisme","جيروند","مركز FKK كبير بين الغابة والأطلسي."],
+["fkk","fr","جزيرة لو ليفانت","Île du Levant Héliopolis","الريفييرا","جزيرة صغيرة، وجزء منها منطقة طبيعية للـFKK."],
+["fkk","ch","كاتسنزي – زيورخ","Katzensee Zürich FKK","زيورخ","بحيرة فيها منطقة مخصصة للـFKK."],
+["fkk","at","لوباو – فيينا","Dechantlacke Lobau Wien FKK","فيينا","منطقة طبيعية للـFKK ضمن محمية لوباو على الدانوب."]
+];
+var S="nature",F="all",Q="";
+var NOTES={fkk:"☀️ FKK (Freikörperkultur) ثقافة العراة الطبيعية، ومسموحة قانونيًا في مناطق محددة فقط. احترم اللوحات، ولا تصور الناس، وابقَ في المنطقة المخصصة.",beach:"🏖️ تأكد من حالة الطقس وأعلام السباحة قبل النزول للماء."};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function chips(){
+var h='<button class="chip" data-f="all" aria-pressed="'+(F=="all")+'">الكل</button>';
+["de","fr","ch","at"].forEach(function(k){h+='<button class="chip" data-f="'+k+'" aria-pressed="'+(F==k)+'">'+C[k]+'</button>'});
+document.getElementById("chips").innerHTML=h;
+}
+function render(){
+chips();
+document.getElementById("note").innerHTML=NOTES[S]?'<div class="note">'+NOTES[S]+'</div>':"";
+var list=D.filter(function(d){
+return d[0]==S&&(F=="all"||d[1]==F)&&(!Q||(d[2]+" "+d[3]+" "+d[4]+" "+d[5]).toLowerCase().indexOf(Q)>-1)
+});
+list.sort(function(a,b){return (b[1]=="de")-(a[1]=="de")});
+var g=document.getElementById("grid");
+if(!list.length){g.innerHTML='<div class="empty">ما فيه نتائج</div>';return}
+g.innerHTML=list.map(function(d){
+var url="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(d[3]);
+return '<div class="card"><h3>'+esc(d[2])+'</h3><div class="meta"><span class="badge'+(d[1]=="de"?" de":"")+'">'+C[d[1]]+'</span><span>'+esc(d[4])+'</span></div><p>'+esc(d[5])+'</p><a href="'+url+'" target="_blank" rel="noopener">📍 افتح في الخريطة</a></div>'
+}).join("");
+}
+document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){
+S=b.dataset.s;
+document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected",x===b)});
+render();
+}});
+document.getElementById("chips").onclick=function(e){var f=e.target.dataset.f;if(f){F=f;render()}};
+document.getElementById("q").oninput=function(e){Q=e.target.value.trim().toLowerCase();render()};
+render();
+</script>
+</body>
+</html>
