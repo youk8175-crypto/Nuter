@@ -1,145 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>دليل الطبيعة – ألمانيا وفرنسا وسويسرا والنمسا</title>
-<meta name="claude:search" content="دليل سياحي عربي لأماكن الطبيعة والشواطئ وشواطئ FKK (العراة القانونية) في ألمانيا بشكل خاص، وفرنسا وسويسرا والنمسا. فيه تبويبات وفلتر حسب الدولة وبحث، وكل مكان له رابط خريطة.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f32">
+<title>دليل الطبيعة والشواطئ | أوروبا</title>
+<link rel="preconnect" href="https://unpkg.com">
+
 <style>
-:root{--bg:#f4f7f2;--card:#fff;--text:#1c2a22;--muted:#5d6e63;--accent:#2e7d4f;--accent2:#e3f1e8;--line:#dbe4dc;--de:#c9a227;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a14;--card:#18261d;--text:#e8f1ea;--muted:#9bb0a1;--accent:#5fc088;--accent2:#1f3528;--line:#294033;--de:#e0b93a}}
-:root[data-theme="dark"]{--bg:#101a14;--card:#18261d;--text:#e8f1ea;--muted:#9bb0a1;--accent:#5fc088;--accent2:#1f3528;--line:#294033;--de:#e0b93a}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
-header{padding:28px 16px 12px;text-align:center}
-h1{margin:0 0 6px;font-size:1.6rem}
-header p{margin:0;color:var(--muted);font-size:.95rem}
-.wrap{max-width:900px;margin:0 auto;padding:0 14px 40px}
-.tabs{display:flex;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0;z-index:5}
-.tab{flex:1;padding:10px 6px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;font:inherit;font-size:.92rem;cursor:pointer}
-.tab[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
-.tools{display:flex;flex-direction:column;gap:10px;margin:6px 0 14px}
-input[type=search]{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
-.chip{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.85rem;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--accent2);border-color:var(--accent);color:var(--accent);font-weight:600}
-.note{background:var(--accent2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.88rem;margin-bottom:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
-.card h3{margin:0;font-size:1.05rem}
-.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
-.badge{background:var(--accent2);color:var(--accent);padding:1px 8px;border-radius:999px}
-.badge.de{background:var(--de);color:#1c1c1c;font-weight:700}
-.card p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
-.card a{align-self:flex-start;color:var(--accent);font-size:.88rem;text-decoration:none;font-weight:600}
-.empty{text-align:center;color:var(--muted);padding:30px}
-footer{text-align:center;color:var(--muted);font-size:.8rem;padding:10px 16px 24px}
+:root{--green:#173f32;--green2:#24634b;--mint:#e9f2eb;--cream:#f7f8f4;--ink:#1d2923;--muted:#66736b;--line:#dce5dd}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+header{background:linear-gradient(120deg,#14382e,#28664c);color:white;padding:24px 18px 28px}
+.wrap{max-width:1180px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:23px;font-weight:800}.brand small{display:block;font-size:13px;font-weight:500;opacity:.8;margin-top:5px}
+.pill{border:1px solid #ffffff55;border-radius:999px;padding:7px 12px;font-size:12px}
+h1{font-size:clamp(25px,4vw,39px);line-height:1.25;margin:25px 0 8px}header p{margin:0;color:#e3eee7;max-width:720px;line-height:1.8}
+main{max-width:1180px;margin:20px auto;padding:0 14px}
+.notice{background:#fff8e8;border:1px solid #ead9aa;padding:12px 14px;border-radius:13px;font-size:13px;line-height:1.7;margin-bottom:16px}
+.controls{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;box-shadow:0 5px 18px #1d39200a}
+label{font-size:12px;color:var(--muted);display:block;margin-bottom:5px}
+select,input,button{font:inherit}select,input{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);min-width:0}
+button{border:0;border-radius:10px;padding:11px 14px;background:var(--green);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:var(--mint);color:var(--green)}button:disabled{opacity:.5;cursor:wait}
+.categories{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.categories button{background:white;color:var(--green);border:1px solid var(--line);padding:9px 13px}
+.categories button.active{background:var(--green);color:white;border-color:var(--green)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.stat{background:white;border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-size:20px;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
+.layout{display:grid;grid-template-columns: minmax(0,1.5fr) minmax(280px,1fr);gap:14px}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.panelhead{padding:13px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.panelhead strong{font-size:15px}
+.results{max-height:560px;overflow:auto}
+.item{padding:13px 14px;border-bottom:1px solid #edf1ed;cursor:pointer}
+.item:hover{background:#f6faf6}.item strong{display:block;margin-bottom:5px;font-size:14px}
+.meta{font-size:12px;color:var(--muted);line-height:1.7}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+a{color:#23654b;text-decoration:none;font-size:12px;font-weight:700}.empty{padding:22px;color:var(--muted);font-size:13px;line-height:1.8}
+.footer{color:var(--muted);font-size:12px;line-height:1.8;padding:18px 2px 35px}
+@media(max-width:800px){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}.results{max-height:360px}}
+@media(max-width:430px){.controls{grid-template-columns:1fr 1fr}.brand{font-size:19px}}
 </style>
 </head>
 <body>
-<header>
-<h1>🌲 دليل الطبيعة والشواطئ</h1>
-<p>ألمانيا (التركيز الأساسي) • فرنسا • سويسرا • النمسا</p>
-</header>
-<div class="wrap">
-<div class="tabs" role="tablist">
-<button class="tab" role="tab" data-s="nature" aria-selected="true">🏞️ الطبيعة</button>
-<button class="tab" role="tab" data-s="beach" aria-selected="false">🏖️ الشواطئ</button>
-<button class="tab" role="tab" data-s="fkk" aria-selected="false">☀️ شواطئ FKK</button>
+<header><div class="wrap">
+<div class="top"><div class="brand">🌲 دليل الطبيعة والشواطئ<small>أوروبا الخضراء • أماكن حقيقية على الخريطة</small></div><span class="pill">ألمانيا · النمسا · فرنسا · سويسرا</span></div>
+<h1>اكتشف أجمل الطبيعة وأماكن السباحة والرياضة</h1>
+<p>دليل تفاعلي للغابات والجبال والشلالات والبحيرات والشواطئ الداخلية والبحرية وحدائق الرياضة. البيانات تُجلب من OpenStreetMap حسب المنطقة التي تعرضها على الخريطة.</p>
+</div></header>
+<main>
+<div class="notice"><b>مصداقية البيانات:</b> لا توجد أماكن تجريبية أو أسماء مخترعة. قد تختلف تغطية OpenStreetMap من منطقة لأخرى؛ لذلك الأرقام المعروضة هي نتائج محمّلة فعلياً وليست أعداداً مضمونة مسبقاً. ظهور شاطئ FKK على الخريطة لا يغني عن التأكد من اللوائح المحلية وموسم السماح.</div>
+<section class="controls">
+<div><label for="country">الدولة</label><select id="country"><option value="de">ألمانيا 🇩🇪</option><option value="at">النمسا 🇦🇹</option><option value="fr">فرنسا 🇫🇷</option><option value="ch">سويسرا 🇨🇭</option></select></div>
+<div><label for="query">ابحث باسم المكان</label><input id="query" placeholder="مثلاً: Eibsee أو Strand"></div>
+<div><label for="radius">مستوى التكبير</label><select id="radius"><option value="auto">حسب الخريطة</option><option value="local">منطقة أصغر (أدق)</option></select></div>
+<div style="display:flex;align-items:end"><button id="load" style="width:100%">ابحث في المنطقة</button></div>
+</section>
+<nav class="categories" aria-label="تصنيفات">
+<button class="active" data-cat="nature">🏔️ الطبيعة</button>
+<button data-cat="beach">🏖️ الشواطئ والسباحة</button>
+<button data-cat="fkk">☀️ شواطئ FKK</button>
+<button data-cat="park">⚽ الحدائق والرياضة</button>
+</nav>
+<div class="stats">
+<div class="stat"><b id="count">0</b><span>مكان ظاهر في النتائج</span></div>
+<div class="stat"><b id="total">0</b><span>نتيجة محمّلة بهذه الجولة</span></div>
+<div class="stat"><b id="countryName">ألمانيا</b><span>الدولة المحددة</span></div>
 </div>
-<div class="tools">
-<input type="search" id="q" placeholder="ابحث باسم المكان أو المنطقة…">
-<div class="chips" id="chips"></div>
+<div class="layout">
+<section class="panel"><div class="panelhead"><strong>🗺️ الخريطة التفاعلية</strong><span class="meta" id="mapHint">حرّك الخريطة ثم ابحث</span></div></section>
+<section class="panel"><div class="panelhead"><strong>الأماكن الموجودة في المنطقة</strong><button class="secondary" id="csv" type="button">تصدير CSV</button></div><div class="results" id="results"><div class="empty">اختر الدولة والتصنيف، ثم اضغط «ابحث في المنطقة». كبّر الخريطة على المنطقة المطلوبة لتحصل على نتائج أدق.</div></div></section>
 </div>
-<div id="note"></div>
-<div class="grid" id="grid"></div>
+<div class="footer">
+مصدر البيانات الجغرافية: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>، وفق رخصة ODbL. البحث يتم عند الطلب عبر خوادم Overpass العامة وقد يتأخر أو يتوقف مؤقتاً عند الضغط العالي.<br>
+مهم: تصنيف «حدائق ورياضة» يجمع الحدائق والمناطق الرياضية المسجلة؛ مساحة الحديقة ومناسبتها لكرة القدم تحتاجان تحققاً إضافياً من تفاصيل الموقع. الأماكن غير الموسومة في OpenStreetMap قد لا تظهر هنا.
 </div>
-<footer>المعلومات للتعريف العام. تأكد من الأوقات والقوانين المحلية قبل الزيارة.</footer>
+</main>
+
 <script>
-var C={de:"ألمانيا",fr:"فرنسا",ch:"سويسرا",at:"النمسا"};
-// [قسم, دولة, الاسم, الاسم للخريطة, المنطقة, الوصف]
-var D=[
-["nature","de","سويسرا الساكسونية","Sächsische Schweiz","ساكسونيا","صخور رملية ضخمة وجسر باستيه الشهير ومسارات مشي رائعة قرب دريسدن."],
-["nature","de","الغابة السوداء","Schwarzwald","بادن-فورتمبرغ","غابات كثيفة وشلالات تريبرغ وبحيرات ومسارات مشي وقرى تقليدية."],
-["nature","de","بحيرة كونيغسزي","Königssee Berchtesgaden","بافاريا","بحيرة صافية بين جبال الألب، وتتجول فيها قوارب كهربائية فقط."],
-["nature","de","زوغشبيتزه","Zugspitze","بافاريا","أعلى قمة في ألمانيا، يوصل لها تلفريك وقطار جبلي."],
-["nature","de","وادي الراين الأوسط","Oberes Mittelrheintal","راينلاند-بفالز","قلاع على التلال ومزارع عنب ورحلات نهرية، من مواقع اليونسكو."],
-["nature","de","وادي الموزل","Moseltal","راينلاند-بفالز","قرى على ضفة النهر ومدرجات عنب ومسارات دراجات."],
-["nature","de","جبال الهارتس وبروكن","Harz Brocken","ساكسونيا السفلى","غابات وقطار بخاري يوصل لقمة بروكن."],
-["nature","de","منتزه مريتس الوطني","Müritz Nationalpark","مكلنبورغ","بحيرات وغابات وطيور برية، مناسب للتخييم والكاياك."],
-["nature","de","كريدفلزن في روغن","Königsstuhl Kreidefelsen Rügen","روغن","جروف طباشير بيضاء فوق بحر البلطيق وسط غابة الزان."],
-["nature","de","بحيرة بودنزي","Bodensee","بادن-فورتمبرغ","بحيرة كبيرة تطل على ألمانيا وسويسرا والنمسا، وجزيرة ماينau بحدائقها."],
-["nature","de","بحر الوادن","Wattenmeer Nationalpark","شمال ألمانيا","مد وجزر وسهول طينية، ويمكن المشي عليها مع مرشد."],
-["nature","de","الأيفل","Nationalpark Eifel","شمال الراين-وستفاليا","بحيرات بركانية وغابات ومسارات مشي هادئة."],
-["nature","fr","مضيق فردون","Gorges du Verdon","بروفانس","وادٍ بمياه فيروزية، مناسب للكاياك والمشي."],
-["nature","fr","مون بلان وشامونيه","Chamonix Mont Blanc","الألب","أعلى قمة في الألب وأنهار جليدية وتلفريك."],
-["nature","fr","كالانك مرسيليا","Calanques National Park Marseille","بروفانس","خلجان بين صخور كلسية ومياه صافية."],
-["nature","fr","إتريتا","Étretat falaises","نورماندي","أقواس وجروف طباشيرية على الأطلسي."],
-["nature","ch","ماترهورن","Matterhorn Zermatt","فاليه","أشهر جبل في سويسرا، ومنطقة زيرمات بدون سيارات."],
-["nature","ch","لاوتربرونن","Lauterbrunnen","برن","وادي فيه عشرات الشلالات وجروف عمودية."],
-["nature","ch","جليد ألتش","Aletsch Glacier","فاليه","أكبر نهر جليدي في الألب، من مواقع اليونسكو."],
-["nature","ch","بحيرة لوتسرن","Lake Lucerne","وسط سويسرا","بحيرة بين الجبال ورحلات بواخر وقمم مثل ريغي."],
-["nature","at","هالشتات","Hallstatt","سالزكامرغوت","قرية على بحيرة بين الجبال، من أجمل مناطق النمسا."],
-["nature","at","غروسغلوكنر","Grossglockner High Alpine Road","كارينثيا","طريق جبلي بانورامي بجانب أعلى قمة في النمسا."],
-["nature","at","شلالات كريمل","Krimml Waterfalls","سالزبورغ","أعلى شلالات في النمسا بثلاث مراحل."],
-["nature","at","فولفغانغزي","Wolfgangsee","سالزكامرغوت","بحيرة هادئة وقرى صغيرة وجبال شافبرغ."],
-["beach","de","زيلت","Sylt Strand Westerland","بحر الشمال","جزيرة بشواطئ طويلة وكثبان وهواء بحري، وسلال شاطئ شهيرة."],
-["beach","de","بينتس – روغن","Binz Strand Rügen","بحر البلطيق","شاطئ رملي واسع ومنتجعات بعمارة تاريخية."],
-["beach","de","فارنموند","Warnemünde Strand","روستوك","شاطئ عريض وميناء ومنارة ومطاعم سمك."],
-["beach","de","تيمندورفر شتراند","Timmendorfer Strand","شلزفيغ-هولشتاين","شاطئ عائلي وسهل الوصول من هامبورغ."],
-["beach","de","هيرينغسدورف – أوزيدوم","Heringsdorf Strand Usedom","أوزيدوم","أطول رصيف بحري في أوروبا وشاطئ رملي ناعم."],
-["beach","de","نوردرناي","Norderney Strand","فريزيا الشرقية","جزيرة بلا سيارات تقريبًا وشواطئ وكثبان."],
-["beach","fr","كوت دازور – نيس","Plage de Nice Promenade des Anglais","الريفييرا","شاطئ حصى وممشى طويل ومياه زرقاء."],
-["beach","fr","بياريتز","Grande Plage Biarritz","الباسك","شاطئ أطلسي مشهور بالأمواج وركوب الأمواج."],
-["beach","fr","كثيب بيلا","Dune du Pilat","أركاشون","أعلى كثيب رملي في أوروبا، والإطلالة على المحيط."],
-["beach","ch","ليدو لوتسرن","Strandbad Lido Luzern","لوتسرن","شاطئ بحيرة بمرافق وسباحة صيفية."],
-["beach","ch","شاطئ بحيرة جنيف","Plage Genève Bains des Pâquis","جنيف","منطقة سباحة على البحيرة بمقاهي وإطلالة على نافورة جيت دو."],
-["beach","at","فورتزي – كلاغنفورت","Strandbad Klagenfurt Wörthersee","كارينثيا","بحيرة دافئة صيفًا وشاطئ كبير بمرافق."],
-["beach","at","بودرسدورف – نويزيدلر","Podersdorf am See Strand","بورغنلاند","بحيرة ضحلة ممتازة للعائلات وركوب الأمواج الشراعية."],
-["fkk","de","بوهنه 16 – زيلت","Sylt FKK Strand Westerland","بحر الشمال","من أشهر مناطق FKK على بحر الشمال، وفيها أقسام منفصلة."],
-["fkk","de","بيرو نوردستراند","Prerow Nordstrand FKK","دارس","واحد من أقدم شواطئ FKK على البلطيق، وشاطئ رملي طبيعي."],
-["fkk","de","أوكرمونده / أوزيدوم","FKK Strand Usedom Ückeritz","أوزيدوم","شواطئ FKK ضمن غابة الصنوبر وبحر البلطيق."],
-["fkk","de","هيدنسي – فيتا","Hiddensee FKK Strand","البلطيق","جزيرة هادئة بدون سيارات وفيها مناطق FKK."],
-["fkk","de","موغلزي – برلين","Müggelsee FKK Berlin","برلين","مناطق FKK على بحيرة داخل برلين."],
-["fkk","de","الحديقة الإنجليزية – ميونخ","Englischer Garten Schönfeldwiese","ميونخ","مرج مخصص لـFKK داخل الحديقة، وهو معروف في المدينة."],
-["fkk","fr","كاب داغد","Cap d'Agde Village Naturiste","لانغدوك","أكبر قرية طبيعية للـFKK في أوروبا، وفيها شاطئ ومرافق."],
-["fkk","fr","مونتاليفيه","Montalivet Naturisme","جيروند","مركز FKK كبير بين الغابة والأطلسي."],
-["fkk","fr","جزيرة لو ليفانت","Île du Levant Héliopolis","الريفييرا","جزيرة صغيرة، وجزء منها منطقة طبيعية للـFKK."],
-["fkk","ch","كاتسنزي – زيورخ","Katzensee Zürich FKK","زيورخ","بحيرة فيها منطقة مخصصة للـFKK."],
-["fkk","at","لوباو – فيينا","Dechantlacke Lobau Wien FKK","فيينا","منطقة طبيعية للـFKK ضمن محمية لوباو على الدانوب."]
-];
-var S="nature",F="all",Q="";
-var NOTES={fkk:"☀️ FKK (Freikörperkultur) ثقافة العراة الطبيعية، ومسموحة قانونيًا في مناطق محددة فقط. احترم اللوحات، ولا تصور الناس، وابقَ في المنطقة المخصصة.",beach:"🏖️ تأكد من حالة الطقس وأعلام السباحة قبل النزول للماء."};
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function chips(){
-var h='<button class="chip" data-f="all" aria-pressed="'+(F=="all")+'">الكل</button>';
-["de","fr","ch","at"].forEach(function(k){h+='<button class="chip" data-f="'+k+'" aria-pressed="'+(F==k)+'">'+C[k]+'</button>'});
-document.getElementById("chips").innerHTML=h;
+const countries={
+ de:{name:"ألمانيا",center:[51.2,10.4],zoom:6},
+ at:{name:"النمسا",center:[47.6,13.5],zoom:7},
+ fr:{name:"فرنسا",center:[46.5,2.3],zoom:6},
+ ch:{name:"سويسرا",center:[46.8,8.2],zoom:7}
+};
+const map=L.map('map').setView(countries.de.center,6);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+let markers=L.layerGroup().addTo(map), records=[], category='nature';
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-cat]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-cat]').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;loadPlaces()}));
+$('country').addEventListener('change',()=>{const c=countries[$('country').value];map.setView(c.center,c.zoom);$('countryName').textContent=c.name;});
+$('load').addEventListener('click',loadPlaces);
+$('query').addEventListener('input',renderResults);
+map.on('moveend',()=>{$('mapHint').textContent='المنطقة الحالية جاهزة للبحث';});
+function selectors(){
+ if(category==='nature') return [
+  'nwr["natural"~"wood|water|wetland|peak|waterfall|glacier|cave|spring|heath|scrub|beach"]',
+  'nwr["leisure"="nature_reserve"]','nwr["boundary"~"national_park|protected_area"]',
+  'nwr["tourism"~"viewpoint|attraction"]'
+ ];
+ if(category==='beach') return [
+  'nwr["natural"="beach"]','nwr["leisure"="beach_resort"]',
+  'nwr["leisure"="swimming_area"]','nwr["sport"="swimming"]'
+ ];
+ if(category==='fkk') return [
+  'nwr["nudism"~"yes|designated"]',
+  'nwr["name"~"FKK|Naturstrand|Textilfrei|Nudist" i]'
+ ];
+ return [
+  'nwr["leisure"="park"]','nwr["leisure"="recreation_ground"]',
+  'nwr["leisure"="sports_centre"]','nwr["leisure"="pitch"]',
+  'nwr["sport"~"soccer|football|basketball|tennis|volleyball|fitness|running"]'
+ ];
 }
-function render(){
-chips();
-document.getElementById("note").innerHTML=NOTES[S]?'<div class="note">'+NOTES[S]+'</div>':"";
-var list=D.filter(function(d){
-return d[0]==S&&(F=="all"||d[1]==F)&&(!Q||(d[2]+" "+d[3]+" "+d[4]+" "+d[5]).toLowerCase().indexOf(Q)>-1)
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function coords(el){if(el.lat&&el.lon)return [el.lat,el.lon];if(el.center)return [el.center.lat,el.center.lon];return null;}
+function label(el){return el.tags?.name||el.tags?.['name:en']||el.tags?.['name:de']||el.tags?.['name:fr']||'مكان بلا اسم مسجل';}
+function mapUrl(p){return `https://www.google.com/maps?q=${p[0]},${p[1]}`;}
+function osmUrl(el){return `https://www.openstreetmap.org/${el.type}/${el.id}`;}
+async function loadPlaces(){
+ const btn=$('load');btn.disabled=true;btn.textContent='جارٍ البحث…';$('results').innerHTML='<div class="empty">جارٍ جلب الأماكن المسجلة في هذه المنطقة…</div>';
+ markers.clearLayers();records=[];
+ try{
+  let b=map.getBounds(), south=b.getSouth(),west=b.getWest(),north=b.getNorth(),east=b.getEast();
+  if($('radius').value==='local' && map.getZoom()<9) throw new Error('كبّر الخريطة إلى مستوى 9 أو أكثر عند اختيار المنطقة الأصغر.');
+  if(map.getZoom()<5) throw new Error('كبّر الخريطة أكثر حتى نبحث في منطقة محددة، وليس في دولة كاملة.');
+  const bbox=`${south},${west},${north},${east}`;
+  const q='[out:json][timeout:45];(\n'+selectors().map(s=>s+'('+bbox+');').join('\n')+'\n);out center tags;';
+  const endpoints=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
+  let data=null,last='';
+  for(const endpoint of endpoints){try{const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:'data='+encodeURIComponent(q)});if(!r.ok)throw new Error('HTTP '+r.status);data=await r.json();break;}catch(e){last=e.message;}}
+  if(!data)throw new Error('مصدر الخرائط مشغول حالياً. حاول بعد قليل. '+last);
+  const seen=new Set();
+  for(const el of data.elements||[]){const p=coords(el);if(!p)continue;const k=el.type+'/'+el.id;if(seen.has(k))continue;seen.add(k);records.push({el,p,name:label(el)});}
+  renderResults();
+  $('mapHint').textContent='المصدر: OpenStreetMap';
+ }catch(e){$('results').innerHTML=`<div class="empty">${esc(e.message)}</div>`;$('count').textContent='0';$('total').textContent='0';}
+ finally{btn.disabled=false;btn.textContent='ابحث في المنطقة';}
+}
+function renderResults(){
+ const term=$('query').value.trim().toLocaleLowerCase();
+ const filtered=records.filter(x=>x.name.toLocaleLowerCase().includes(term)||(x.el.tags?.['name:en']||'').toLocaleLowerCase().includes(term));
+ $('count').textContent=filtered.length;$('total').textContent=records.length;
+ markers.clearLayers();
+ filtered.forEach((x,i)=>{
+  const m=L.marker(x.p).bindPopup(`<b>${esc(x.name)}</b><br>${esc(x.el.tags?.natural||x.el.tags?.leisure||x.el.tags?.sport||'مكان مسجل')}<br><a target="_blank" rel="noopener" href="${mapUrl(x.p)}">افتح Google Maps</a>`);
+  m.addTo(markers);
+ });
+ const out=filtered.slice(0,300);
+ $('results').innerHTML=out.length?out.map((x,i)=>`<article class="item" data-i="${i}"><strong>${esc(x.name)}</strong><div class="meta">${esc(x.el.tags?.natural||x.el.tags?.leisure||x.el.tags?.sport||x.el.tags?.tourism||'تصنيف غير محدد')} · ${x.p[0].toFixed(5)}, ${x.p[1].toFixed(5)}</div><div class="meta">${category==='fkk'?'وسم FKK/العري موجود في بيانات OpenStreetMap؛ تحقق من السماح المحلي.': 'بيانات من OpenStreetMap؛ تحقق من الوصول والقواعد قبل الزيارة.'}</div><div class="links"><a target="_blank" rel="noopener" href="${mapUrl(x.p)}">Google Maps ↗</a><a target="_blank" rel="noopener" href="${osmUrl(x.el)}">مصدر المكان ↗</a></div></article>`).join(''):'<div class="empty">ماكو نتائج مسجلة بهذا التصنيف داخل حدود الخريطة الحالية. حرّك الخريطة أو كبّرها أو جرّب منطقة ثانية.</div>';
+ $('results').querySelectorAll('.item').forEach((node)=>node.addEventListener('click',()=>{const x=out[Number(node.dataset.i)];map.setView(x.p,Math.max(map.getZoom(),13));}));
+}
+$('csv').addEventListener('click',()=>{
+ const term=$('query').value.trim().toLocaleLowerCase(),arr=records.filter(x=>x.name.toLocaleLowerCase().includes(term));
+ const rows=[['name','latitude','longitude','osm_url','google_maps'],...arr.map(x=>[x.name,x.p[0],x.p[1],osmUrl(x.el),mapUrl(x.p)])];
+ const csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n');
+ const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='nature-guide-places.csv';a.click();URL.revokeObjectURL(url);
 });
-list.sort(function(a,b){return (b[1]=="de")-(a[1]=="de")});
-var g=document.getElementById("grid");
-if(!list.length){g.innerHTML='<div class="empty">ما فيه نتائج</div>';return}
-g.innerHTML=list.map(function(d){
-var url="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(d[3]);
-return '<div class="card"><h3>'+esc(d[2])+'</h3><div class="meta"><span class="badge'+(d[1]=="de"?" de":"")+'">'+C[d[1]]+'</span><span>'+esc(d[4])+'</span></div><p>'+esc(d[5])+'</p><a href="'+url+'" target="_blank" rel="noopener">📍 افتح في الخريطة</a></div>'
-}).join("");
-}
-document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){
-S=b.dataset.s;
-document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected",x===b)});
-render();
-}});
-document.getElementById("chips").onclick=function(e){var f=e.target.dataset.f;if(f){F=f;render()}};
-document.getElementById("q").oninput=function(e){Q=e.target.value.trim().toLowerCase();render()};
-render();
 </script>
-</body>
-</html>
+</body></html>
